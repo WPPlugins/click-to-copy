@@ -1,0 +1,137 @@
+# Copyright (C) 2024 Al Amin
+# This file is distributed under the GPLv3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Click to Copy -- Copy 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/click-to-copy-block\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-05-28T03:05:54+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.10.0\n"
+"X-Domain: clipboard\n"
+
+#. Plugin Name of the plugin
+#: D:\Ampps\www\wordpress\wp-content\plugins\click-to-copy-block\click-to-copy-block.php
+msgid "Click to Copy -- Copy"
+msgstr ""
+
+#. Description of the plugin
+#: D:\Ampps\www\wordpress\wp-content\plugins\click-to-copy-block\click-to-copy-block.php
+msgid "The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying."
+msgstr ""
+
+#. Author of the plugin
+#: D:\Ampps\www\wordpress\wp-content\plugins\click-to-copy-block\click-to-copy-block.php
+msgid "Al Amin"
+msgstr ""
+
+#. Author URI of the plugin
+#: D:\Ampps\www\wordpress\wp-content\plugins\click-to-copy-block\click-to-copy-block.php
+msgid "https://profiles.wordpress.org/alamincmt"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9636
+#: dist/editor.js:9670
+msgid "Input"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9638
+msgid "Content"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9642
+msgid "Elements"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9644
+#: dist/editor.js:9661
+msgid "Label"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9646
+msgid "Icon"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9648
+msgid "Text"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9651
+msgid "Select Forms"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9652
+msgid "Select Form"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9663
+#: dist/editor.js:9671
+#: dist/editor.js:9682
+msgid "Typography"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9665
+msgid "Color"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9673
+#: dist/editor.js:9684
+msgid "Colors"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9675
+#: dist/editor.js:9688
+msgid "Padding"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9677
+#: dist/editor.js:9686
+msgid "Border"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:9680
+msgid "Button"
+msgstr ""
+
+#: block.json
+msgctxt "block title"
+msgid "Click to Copy"
+msgstr ""
+
+#: block.json
+msgctxt "block description"
+msgid "The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying"
+msgstr ""
+
+#: block.json
+msgctxt "block keyword"
+msgid "click to copy"
+msgstr ""
+
+#: block.json
+msgctxt "block keyword"
+msgid "copy to clipboard"
+msgstr ""
+
+#: block.json
+msgctxt "block keyword"
+msgid "block"
+msgstr ""
