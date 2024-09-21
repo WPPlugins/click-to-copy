@@ -1,22 +1,22 @@
-# Copyright (C) 2024 Al Amin
+# Copyright (C) 2024 Abu Hayat
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Click to Copy -- Copy 1.0.0\n"
+"Project-Id-Version: Click to Copy 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/click-to-copy-block\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-05-28T03:05:54+00:00\n"
+"POT-Creation-Date: 2024-07-17T10:54:31+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.10.0\n"
 "X-Domain: clipboard\n"
 
 #. Plugin Name of the plugin
 #: D:\Ampps\www\wordpress\wp-content\plugins\click-to-copy-block\click-to-copy-block.php
-msgid "Click to Copy -- Copy"
+msgid "Click to Copy"
 msgstr ""
 
 #. Description of the plugin
@@ -26,89 +26,96 @@ msgstr ""
 
 #. Author of the plugin
 #: D:\Ampps\www\wordpress\wp-content\plugins\click-to-copy-block\click-to-copy-block.php
-msgid "Al Amin"
+msgid "Abu Hayat"
 msgstr ""
 
 #. Author URI of the plugin
 #: D:\Ampps\www\wordpress\wp-content\plugins\click-to-copy-block\click-to-copy-block.php
-msgid "https://profiles.wordpress.org/alamincmt"
+msgid "https://profiles.wordpress.org/abuhayat/"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9636
-#: dist/editor.js:9670
+#: dist/editor.js:11541
+#: dist/editor.js:11579
 msgid "Input"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9638
+#: dist/editor.js:11543
 msgid "Content"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9642
+#: dist/editor.js:11547
 msgid "Elements"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9644
-#: dist/editor.js:9661
+#: dist/editor.js:11551
+#: dist/editor.js:11570
 msgid "Label"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9646
+#: dist/editor.js:11553
 msgid "Icon"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9648
+#: dist/editor.js:11557
 msgid "Text"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9651
+#: dist/editor.js:11560
 msgid "Select Forms"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9652
+#: dist/editor.js:11561
 msgid "Select Form"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9663
-#: dist/editor.js:9671
-#: dist/editor.js:9682
+#: dist/editor.js:11572
+#: dist/editor.js:11580
+#: dist/editor.js:11597
+#: dist/editor.js:11611
 msgid "Typography"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9665
+#: dist/editor.js:11574
 msgid "Color"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9673
-#: dist/editor.js:9684
+#: dist/editor.js:11582
+#: dist/editor.js:11599
+#: dist/editor.js:11613
 msgid "Colors"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9675
-#: dist/editor.js:9688
+#: dist/editor.js:11586
+#: dist/editor.js:11603
 msgid "Padding"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9677
-#: dist/editor.js:9686
+#: dist/editor.js:11588
+#: dist/editor.js:11601
 msgid "Border"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:9680
+#: dist/editor.js:11595
 msgid "Button"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:11609
+msgid "Hover content"
 msgstr ""
 
 #: block.json

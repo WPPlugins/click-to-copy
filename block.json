@@ -19,6 +19,24 @@
 			"type": "string",
 			"default": ""
 		},
+		"hoverContent": {
+			"type": "object",
+			"default": {
+				"typo": {
+					"fontSize": {
+						"desktop": 15,
+						"tablet": 14,
+						"mobile": 14
+					},
+					"fontWeight": 400,
+					"lineHeight": "135%"
+				},
+				"colors": {
+					"color": "#fff",
+					"bg": "#000"
+				}
+			}
+		},
 		"input": {
 			"type": "object",
 			"default": {
@@ -64,7 +82,7 @@
 				},
 				"fontWeight": 400,
 				"fontFamily": "Arial, sans-serif",
-				"lineHeight": "200%"
+				"lineHeight": "135%"
 			}
 		},
 		"inputColors": {
