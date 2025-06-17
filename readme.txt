@@ -1,10 +1,10 @@
 === Click To Copy - Clipboard plugin for WP===
-Contributors: abuhayat, btechnologies
+Contributors: bplugins, abuhayat, btechnologies
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: click to copy, copy to clipboard, one click copying, copy button, Gutenberg block
-Requires at least: 5.0+
-Tested up to: 6.6.2
-Stable tag: 1.0.1
+Requires at least: 6.5+
+Tested up to: 6.8.1 
+Stable tag: 1.0.2 
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -12,6 +12,13 @@ License URI: http://www.gnu.org/licenses/gpl-3.0.html
 The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying.
 
 == Description ==
+
+The Click To Copy Block plugin allows users to easily copy text or code snippets with a single click, enhancing engagement and simplifying content sharing on your WordPress site.
+
+**[Demos](https://bplugins.com/products/click-to-copy/#demos)**
+
+
+## The best click-to-copy plugin for WordPress is here ★★★★★ ##
 
 The Click To Copy Block plugin is a versatile addition to your WordPress toolkit, designed to streamline content copying on your website. With this plugin, users can easily copy text or code snippets with a single click, improving user experience and encouraging engagement.
 
@@ -23,9 +30,19 @@ The Click To Copy Block plugin is free to use and compatible with any standard W
 
 Enhance your WordPress site today with the Click To Copy Block plugin and empower your visitors to effortlessly copy and share your content with ease.
 
-**[Demos](https://bplugins.com/products/click-to-copy/#demos)**
+## CLICK-TO-COPY IS PERFECT FOR ##
 
-= Features =
+* **Code Sharing Websites**
+* **E-commerce Sites**
+* **Documentation Sites**
+* **Support or FAQ Pages**
+
+The Click to Copy plugin makes copying content fast. Beautiful designs can easily be created with different forms. You can quickly and easily collect the necessary information and share it with others using this plugin.
+
+###  CLICK-TO-COPY GAME-CHANGING FEATURES ###
+
+See the features that make Click-To-Copy the **Best Click-To-Copy for WordPress**
+
 - Copy text, links, codes, and more with just one click - Our plugin effortlessly handles various content duplication needs.
 - Customize your display with ease by showing/hiding as many elements as you want.
 - Choose from 4 layouts – Default, Form1, Form2, Form3, Form4 – to suit your preferences.
@@ -34,6 +51,32 @@ Enhance your WordPress site today with the Click To Copy Block plugin and empowe
 - With ease of integration at its core, our plugin seamlessly meshes with your existing codebase, making it a top choice among developers.
 - Crafted with your site's search engine ranking in mind, our plugin ensures flawless SEO performance, safeguarding your online visibility.
 
+### Why Click-To-Copy is such a game-changer? ###
+
+* **Configure** — Setting up the plugin is a very simple process. Users can adjust various settings according to their needs. You can customize things using the user-friendly interface. Additionally, <a href="https://bplugins.com/docs/click-to-copy" target="_blank">**the documentation**</a> for the plugin is excellent and gives you a thorough rundown of each feature.
+
+* **Forms** — Users can choose from different forms based on their needs.
+
+* **Customize** — Users are able to change the appearance of various forms as per their requirements. Layout, typeface and color can all be changed. To further enhance the user experience, it is also possible to add and remove the most used custom fields
+
+* **Customer Service** — Our staff is always available to assist you. It's easy for users to <a href="https://bplugins.com/support" target="_blank">**ask questions**</a> and get quick answers.
+
+* **Updates** — With frequent updates, we bring the functionality and performance of the plugin up to date. Upgrading to newer versions is also easy, ensuring uninterrupted service.
+
+
+#### Click-To-Copy is perfect for: ####
+✔ Bloggers
+✔ Course Creators
+✔ Coaches / Trainers
+✔ eCommerce Store Owners
+✔ Niche Sites
+✔ Businesses
+✔ Local Businesses
+✔ Startups
+✔ Personal Brands
+✔ Real Estate Agents
+✔ Artists & Photographers
+✔ All WordPress Websites
 
 = How to use =
 - Go to the Plugins Menu in WordPress
@@ -99,6 +142,9 @@ You can post your questions on the [support forum here]()
  
 == Changelog ==
 
+= 1.0.2 - 6 Oct, 24 =
+* Some problem fixed.
+
 = 1.0.1 =
 * New feature Form-4 added.
 
@@ -107,6 +153,9 @@ You can post your questions on the [support forum here]()
 
 
 == Upgrade Notice ==
+
+= 1.0.2 - 6 Oct, 24 =
+* Some problem fixed.
 
 = 1.0.1 =
 * New feature Form-4 added.
