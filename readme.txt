@@ -1,10 +1,10 @@
-=== Click To Copy - Clipboard plugin for WP===
+=== Click To Copy - Clipboard plugin for WP ===
 Contributors: bplugins, abuhayat, btechnologies
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: click to copy, copy to clipboard, one click copying, copy button, Gutenberg block
-Requires at least: 6.5+
-Tested up to: 6.8.1 
-Stable tag: 1.0.2 
+Requires at least: 5.0+
+Tested up to: 6.8.1
+Stable tag: 1.0.3
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -142,6 +142,9 @@ You can post your questions on the [support forum here]()
  
 == Changelog ==
 
+= 1.0.3 - 25 June, 2025 =
+* Rich text is used to provide content on the backend.
+
 = 1.0.2 - 6 Oct, 24 =
 * Some problem fixed.
 
@@ -153,6 +156,9 @@ You can post your questions on the [support forum here]()
 
 
 == Upgrade Notice ==
+
+= 1.0.3 - 25 June, 2025 =
+* Rich text is used to provide content on the backend.
 
 = 1.0.2 - 6 Oct, 24 =
 * Some problem fixed.
