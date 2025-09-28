@@ -1,10 +1,10 @@
-=== Click To Copy - Clipboard plugin for WP ===
-Contributors: bplugins, abuhayat, btechnologies
+=== Click To Copy – Copy Text or Code to Clipboard Instantly ===
+Contributors: bplugins, abuhayat, shihabshamim, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: click to copy, copy to clipboard, one click copying, copy button, Gutenberg block
 Requires at least: 5.0+
 Tested up to: 6.8.1
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -30,14 +30,29 @@ The Click To Copy Block plugin is free to use and compatible with any standard W
 
 Enhance your WordPress site today with the Click To Copy Block plugin and empower your visitors to effortlessly copy and share your content with ease.
 
-## CLICK-TO-COPY IS PERFECT FOR ##
+---
 
-* **Code Sharing Websites**
-* **E-commerce Sites**
-* **Documentation Sites**
-* **Support or FAQ Pages**
+=  Free Features =
 
-The Click to Copy plugin makes copying content fast. Beautiful designs can easily be created with different forms. You can quickly and easily collect the necessary information and share it with others using this plugin.
+-  Fully customizable
+-  Set custom color
+-  Build-in templates
+-  Support links
+-  Typography 
+-  Responsive layout
+-  Easy to use
+
+=  Pro Features =
+-  15+ Ready-to-Use themes
+-  Fully customizable
+-  Set custom color,Background Color
+-  Fully customizable margin, padding, border radius, and borders
+-  Build-in templates
+-  Support links
+-  Typography 
+-  Responsive layout
+-  Easy to use
+
 
 ###  CLICK-TO-COPY GAME-CHANGING FEATURES ###
 
@@ -79,12 +94,12 @@ See the features that make Click-To-Copy the **Best Click-To-Copy for WordPress*
 ✔ All WordPress Websites
 
 = How to use =
-- Go to the Plugins Menu in WordPress
-- Search for “click to copy”
-- Click “Install”
-- Activate the click to copy block Plugin on your Plugins Menu
+This is a block plugin and can only be used in the Gutenberg Block Editor.
 
-* For installation help click on Installation Tab
+- Go to the page/posts where you want to embed the click to copy.
+- Search click to copy by clicking on the + button on the Gutenberg block editor. 
+- Select Click To Copy block
+- Enjoy!
 
 = Feedback =
 - Liked that plugin? Hate it? Want a new feature? [Add a feedback](https://wordpress.org/support/plugin/click-to-copy/ 'Add feedback')
@@ -101,7 +116,7 @@ See the features that make Click-To-Copy the **Best Click-To-Copy for WordPress*
 1. Download the **click-to-copy** plugin (*.zip file*)
 2. In your admin area, go to the Plugins menu and click on **Add New**
 3. Click on **Upload Plugin** and choose the **`click-to-copy.zip`** file and click on **Install Now**
-4. Activate the plugin and Enjoy!
+4. Activate the plugin and Enjoy! 
 
 = Manually: =
 1. Download and upload the **click to copy** plugin to the **`/wp-content/plugins/`** directory
@@ -113,6 +128,9 @@ See the features that make Click-To-Copy the **Best Click-To-Copy for WordPress*
 = Is Click To Copy Block free? =
 
 Yes, Click To Copy Block is a free Gutenberg block plugin.
+
+= Then why do I see $29? =  
+The $29 is for the **Pro version** with advanced features. You can continue using the free version without upgrading.  
 
 = Does it work with any WordPress theme? =
 
@@ -128,21 +146,23 @@ You can use unlimited times as you want.
 
 = Where can I get support? =
 
-You can post your questions on the [support forum here]()
+You can post your questions on the [support forum here](https://wordpress.org/support/plugin/click-to-copy/)
 
 == Screenshots ==
 
-1. Settings
-2. Default
-3. Form-1
-4. Form-2
-5. Form-3
-6. Form-4
+1. Preview-1
+2. Preview-2
+3. Setting
+
  
  
 == Changelog ==
 
-= 1.0.3 - 25 June, 2025 =
+= 1.0.4 - 24 June, 2025 =
+* Copied! Translation available;
+*Added 15+ stylish themes;
+
+= 1.0.3 - 23 June, 2025 =
 * Rich text is used to provide content on the backend.
 
 = 1.0.2 - 6 Oct, 24 =
@@ -157,7 +177,11 @@ You can post your questions on the [support forum here]()
 
 == Upgrade Notice ==
 
-= 1.0.3 - 25 June, 2025 =
+= 1.0.4 - 24 June, 2025 =
+* Copied! Translation available;
+*Added 15+ stylish themes;
+
+= 1.0.3 - 23 June, 2025 =
 * Rich text is used to provide content on the backend.
 
 = 1.0.2 - 6 Oct, 24 =

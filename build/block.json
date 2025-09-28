@@ -42,7 +42,8 @@
       "type": "object",
       "default": {
         "label": "Enter Your Label",
-        "offerContent": "Input Your Data"
+        "offerContent": "Input Your Data",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z'/></svg>"
       }
     },
     "elements": {
@@ -50,7 +51,9 @@
       "default": {
         "label": true,
         "icon": true,
-        "text": true
+        "text": true,
+        "symbleIcon": true,
+        "inputClickToCopy": true
       }
     },
     "forms": {
@@ -153,6 +156,92 @@
         "color": "#fff",
         "size": 18
       }
+    },
+    "styles": {
+      "type": "object",
+      "default": {
+        "bg": {},
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "left": "0px",
+            "right": "0px",
+            "bottom": "0px"
+          },
+          "tablet": {
+            "top": "0px",
+            "left": "0px",
+            "right": "0px",
+            "bottom": "0px"
+          },
+          "mobile": {
+            "top": "0px",
+            "left": "0px",
+            "right": "0px",
+            "bottom": "0px"
+          }
+        },
+        "margin": {
+          "desktop": {
+            "top": "0px",
+            "left": "0px",
+            "right": "0px",
+            "bottom": "0px"
+          },
+          "tablet": {
+            "top": "0px",
+            "left": "0px",
+            "right": "0px",
+            "bottom": "0px"
+          },
+          "mobile": {
+            "top": "0px",
+            "left": "0px",
+            "right": "0px",
+            "bottom": "0px"
+          }
+        },
+        "icon": {
+          "color": "#fff",
+          "size": 16
+        },
+        "input": {
+          "border": {},
+          "hoverBorder": {},
+          "hoverBg": {},
+          "alignment": "left",
+          "radius": {
+            "top": "8px",
+            "left": "8px",
+            "right": "8px",
+            "bottom": "8px"
+          },
+          "hoverShadow": [],
+          "shadow": [],
+          "text": {
+            "margin": {
+              "top": "0px",
+              "left": "0px",
+              "right": "20px",
+              "bottom": "0px"
+            }
+          },
+          "margin": {
+            "top": "0px",
+            "left": "0px",
+            "right": "0px",
+            "bottom": "0px"
+          }
+        },
+        "label": {
+          "margin": {
+            "top": "10px",
+            "left": "10px",
+            "right": "10px",
+            "bottom": "10px"
+          }
+        }
+      }
     }
   },
   "supports": {
@@ -173,17 +262,16 @@
     }
   },
   "editorScript": [
-    "file:./index.js"
+    "file:./index.js",
+    "wp-api"
   ],
   "editorStyle": "file:./index.css",
   "style": [
-    "file:./view.css",
-    "ctcb-click-to-copy-style"
+    "file:./view.css"
   ],
   "render": "file:./render.php",
   "viewScript": [
     "file:./view.js",
-    "jquery",
-    "ctcb-click-to-copy-script"
+    "jquery"
   ]
 }
