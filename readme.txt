@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: click to copy, copy to clipboard, one click copying, copy button, Gutenberg block
 Requires at least: 5.0+
 Tested up to: 6.8.1
-Stable tag: 1.0.4
+Stable tag: 2.0.0
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -51,6 +51,7 @@ Enhance your WordPress site today with the Click To Copy Block plugin and empowe
 -  Support links
 -  Typography 
 -  Responsive layout
+-  Easily embed click to copy anywhere using shortcodes.
 -  Easy to use
 
 
@@ -157,10 +158,14 @@ You can post your questions on the [support forum here](https://wordpress.org/su
  
  
 == Changelog ==
+= 2.0.0 - 29 Sep, 2025 =
+*Added 15+ stylish themes;
+* Added modern dashboard;
+
 
 = 1.0.4 - 24 June, 2025 =
 * Copied! Translation available;
-*Added 15+ stylish themes;
+
 
 = 1.0.3 - 23 June, 2025 =
 * Rich text is used to provide content on the backend.

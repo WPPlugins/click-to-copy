@@ -3,7 +3,7 @@
 /**
  * Plugin Name:       Click to Copy
  * Description:       The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying.
- * Version:           1.0.4
+ * Version:           2.0.0
  * Author:            bPlugins
  * Author URI:        http://bplugins.com
  * License:           GPLv3
@@ -17,7 +17,7 @@ if ( function_exists( 'ctc_fs' ) ) {
     ctc_fs()->set_basename( false, __FILE__ );
 } else {
     // Defined Constant
-    define( 'CTC_PLUGIN_VERSION', ( 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.4' ) );
+    define( 'CTC_PLUGIN_VERSION', ( 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '2.0.0' ) );
     define( 'CTC_DIR_URL', plugin_dir_url( __FILE__ ) );
     define( 'CTC_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
     define( 'CTC_DIR_PATH', plugin_dir_path( __FILE__ ) );

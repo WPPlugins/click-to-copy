@@ -32,7 +32,7 @@ class BPCTCMenu {
 			'manage_options',
 			'click-to-copy-dashboard',
 			[$this, 'renderDashboardPage'],
-			2
+			1
 		);
 	} 
 
