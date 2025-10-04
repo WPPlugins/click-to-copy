@@ -3,7 +3,7 @@
 
 if ( !defined( 'ABSPATH' ) ) { exit; } 
 
-class BPCTCMenu {
+class CTCproAdminMenu {
 	public function __construct() {
 		add_action( 'admin_menu', [ $this, 'adminMenu' ] );
 		add_action( 'admin_enqueue_scripts', [$this, 'adminEnqueueScripts'] );
@@ -27,13 +27,14 @@ class BPCTCMenu {
 		);
 		add_submenu_page(
 			'click-to-copy-dashboard',
-			__('Help - bPlugins', 'click-to-copy'),
-			__('Help', 'click-to-copy'),
+			__('Help And Demo - bPlugins', 'click-to-copy'),
+			__('Help And Demo', 'click-to-copy'),
 			'manage_options',
 			'click-to-copy-dashboard',
 			[$this, 'renderDashboardPage'],
 			1
 		);
+	
 	} 
 
 
@@ -55,9 +56,6 @@ class BPCTCMenu {
 			wp_set_script_translations( 'ctc-admin-dashboard', 'click-to-copy', CTC_DIR_PATH . 'languages' );
 				
 		}
-		wp_enqueue_style( 'apb-admin-post', CTC_DIR_URL . 'build/admin-post.css', [], CTC_PLUGIN_VERSION );
-			wp_enqueue_script( 'apb-admin-post', CTC_DIR_URL . 'build/admin-post.js', [], CTC_PLUGIN_VERSION, true );
-			wp_set_script_translations( 'apb-admin-post', 'click-to-copy', CTC_DIR_PATH . 'languages' );
 	}
 }
-new BPCTCMenu();
+new CTCproAdminMenu();

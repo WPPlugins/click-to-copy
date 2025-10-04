@@ -1,13 +1,12 @@
-    <?php
+<?php
 
     if ( !defined( 'ABSPATH' ) ) { exit; }
-
 class CTC_Shortcode {
     private $post_type = 'ctc';
     	public function __construct() {
+		add_shortcode( 'ctc', [$this, 'onAddShortcode'] );
 		add_action( 'admin_enqueue_scripts', [$this, 'adminEnqueueScripts'] );
 		add_action( 'init', [$this, 'onInit'] );
-		add_shortcode( 'ctc', [$this, 'onAddShortcode'] );
 		add_filter( 'manage_ctc_posts_columns', [$this, 'manageCTCPostsColumns'], 10 );
 		add_action( 'manage_ctc_posts_custom_column', [$this, 'manageCTCPostsCustomColumns'], 10, 2 );
 		add_action( 'use_block_editor_for_post', [$this, 'useBlockEditorForPost'], 999, 2 );
@@ -42,8 +41,9 @@ class CTC_Shortcode {
 			'supports'				=> [ 'title', 'editor' ],
 			'template' => [ [ 'ctcb/click-to-copy' ] ],
 			'template_lock'			=> 'all',
-		] ); // Register Post Type
+		] );
 	}
+	
 	function onAddShortcode( $atts ) {
 		$post_id = $atts['id'];
 		$post = get_post( $post_id );

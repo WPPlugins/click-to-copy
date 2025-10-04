@@ -3,11 +3,12 @@
 /**
  * Plugin Name:       Click to Copy
  * Description:       The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying.
- * Version:           2.0.0
+ * Version:           2.0.1
  * Author:            bPlugins
  * Author URI:        http://bplugins.com
  * License:           GPLv3
  * License URI:       https://www.gnu.org/licenses/gpl-3.0.txt
+ * Plugin URI: https://wordpress.org/plugins/click-to-copy/
  * Text Domain:       clipboard
  */
 if ( !defined( 'ABSPATH' ) ) {
@@ -17,7 +18,7 @@ if ( function_exists( 'ctc_fs' ) ) {
     ctc_fs()->set_basename( false, __FILE__ );
 } else {
     // Defined Constant
-    define( 'CTC_PLUGIN_VERSION', ( 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '2.0.0' ) );
+    define( 'CTC_PLUGIN_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === sanitize_text_field( $_SERVER['HTTP_HOST'] ) ? time() : '2.0.1' ) );
     define( 'CTC_DIR_URL', plugin_dir_url( __FILE__ ) );
     define( 'CTC_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
     define( 'CTC_DIR_PATH', plugin_dir_path( __FILE__ ) );
@@ -53,11 +54,18 @@ if ( function_exists( 'ctc_fs' ) ) {
                         'days'               => 7,
                         'is_require_payment' => false,
                     ],
-                    'menu'                => array(
+                    'menu'                => ( CTC_HAS_PRO ? array(
                         'slug'       => 'click-to-copy-dashboard',
                         'first-path' => 'admin.php?page=click-to-copy-dashboard#/welcome',
                         'support'    => false,
-                    ),
+                    ) : array(
+                        'slug'       => 'click-to-copy-dashboard',
+                        'first-path' => 'tools.php?page=click-to-copy-dashboard#/welcome',
+                        'support'    => false,
+                        'parent'     => array(
+                            'slug' => 'tools.php',
+                        ),
+                    ) ),
                 ];
                 $ctc_fs = ( CTC_HAS_PRO && file_exists( $fsStartPath ) ? fs_dynamic_init( $bptbConfig ) : fs_lite_dynamic_init( $bptbConfig ) );
             }
@@ -76,8 +84,10 @@ if ( function_exists( 'ctc_fs' ) ) {
 
     if ( CTC_HAS_PRO && bpctcPremiumChecker() ) {
         require_once CTC_DIR_PATH . '/inc/ShortCode.php';
+        require_once CTC_DIR_PATH . '/inc/ProAdminMenu.php';
+    } else {
+        require_once CTC_DIR_PATH . '/inc/AdminMenu.php';
     }
-    require_once CTC_DIR_PATH . '/inc/Menu.php';
     if ( !class_exists( "CTCBClickToCopy" ) ) {
         class CTCBClickToCopy {
             public function __construct() {
@@ -87,11 +97,17 @@ if ( function_exists( 'ctc_fs' ) ) {
                 add_action( 'enqueue_block_editor_assets', [$this, 'ctcEnqueueBlockEditorAssets'] );
             }
 
+            // Initialize Gutenberg block & translations
+            public function onInit() {
+                register_block_type( __DIR__ . '/build' );
+                wp_set_script_translations( 'ctcb-click-to-copy-editor-script', 'clipboard', plugin_dir_path( __FILE__ ) . 'languages' );
+                wp_set_script_translations( 'ctcb-click-to-copy-view-script', 'clipboard', plugin_dir_path( __FILE__ ) . 'languages' );
+            }
+
             function ctcEnqueueBlockEditorAssets() {
                 wp_add_inline_script( 'ctcb-click-to-copy-editor-script', 'const ctcbpipecheck =  ' . wp_json_encode( bpctcPremiumChecker() ) . ';', 'before' );
             }
 
-            // AJAX premium checker
             // Register plugin settings
             public function registerSettings() {
                 register_setting( 'bpctcUtils', 'bpctcUtils', [
@@ -107,13 +123,6 @@ if ( function_exists( 'ctc_fs' ) ) {
                     ] ),
                     'sanitize_callback' => 'sanitize_text_field',
                 ] );
-            }
-
-            // Initialize Gutenberg block & translations
-            public function onInit() {
-                register_block_type( __DIR__ . '/build' );
-                wp_set_script_translations( 'ctcb-click-to-copy-editor-script', 'clipboard', plugin_dir_path( __FILE__ ) . 'languages' );
-                wp_set_script_translations( 'ctcb-click-to-copy-view-script', 'clipboard', plugin_dir_path( __FILE__ ) . 'languages' );
             }
 
         }
