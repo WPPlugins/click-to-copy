@@ -1,21 +1,24 @@
 === Click To Copy – Copy Text or Code to Clipboard Instantly ===
-Contributors: bplugins, abuhayat, shihabshamim, freemius
+Contributors: bplugins, abuhayat, shihabshamim,freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
-Tags: click to copy, copy to clipboard, one click copying, copy button, Gutenberg block
+Tags: click to copy, copy to clipboard, one click copying, copy button , Gutenberg block
 Requires at least: 5.0+
-Tested up to: 6.8.1
-Stable tag: 2.0.1
-Requires PHP: 7.1
+Tested up to: 7.0
+Stable tag: 2.0.2
+Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying.
+The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying .
 
 == Description ==
 
-The Click To Copy Block plugin allows users to easily copy text or code snippets with a single click, enhancing engagement and simplifying content sharing on your WordPress site.
+The Click To Copy Block plugin allows users to easily copy text or code snippets with a single click, enhancing engagement and simplifying content sharing on your WordPress site .
 
-**[Demos](https://bplugins.com/products/click-to-copy/#demos)**
+**[Click To Copy](https://bplugins.com/products/click-to-copy)** | **[Documentation](https://bplugins.com/docs/click-to-copy/)** | **[Demos](https://bplugins.com/products/click-to-copy/#demos)** | **[Pricing](https://bplugins.com/products/click-to-copy/pricing/)**
+
+
+
 
 
 ## The best click-to-copy plugin for WordPress is here ★★★★★ ##
@@ -43,6 +46,7 @@ Enhance your WordPress site today with the Click To Copy Block plugin and empowe
 -  Easy to use
 
 =  Pro Features =
+-  Universal Shortcodes: Compatible with all page builders
 -  15+ Ready-to-Use themes
 -  Fully customizable
 -  Set custom color,Background Color
@@ -158,9 +162,11 @@ You can post your questions on the [support forum here](https://wordpress.org/su
  
  
 == Changelog ==
-= 2.0.0 - 29 Sep, 2025 =
+= 2.0.2 - 22 June, 2026 =
+*Added a modern and intuitive dashboard layout.;
+
+= 2.0.1 - 29 Sep, 2025 =
 *Added 15+ stylish themes;
-* Added modern dashboard;
 
 
 = 1.0.4 - 24 June, 2025 =
