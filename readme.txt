@@ -1,135 +1,178 @@
-=== Click To Copy – let visitors copy text with a single click ===
-Contributors: bplugins, abuhayat, shihabshamim, freemius
-Tags: click to copy, copy to clipboard, one click copying, copy button, gutenberg block
-Tested up to: 7.1
-Stable tag: 2.0.3
-Requires PHP: 7.4
-Requires at least: 5.0+
+=== Click To Copy – Copy Text or Code to Clipboard Instantly ===
+Contributors: bplugins, abuhayat, shihabshamim,freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
+Tags: click to copy, copy to clipboard, one click copying, copy button , Gutenberg block
+Requires at least: 6.5
+Tested up to: 7.1
+Stable tag: 2.0.4
+Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Add a click to copy button in WordPress. Let visitors copy text, code snippets, coupons, and links to the clipboard with one click – Gutenberg block .
+The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying .
 
 == Description ==
 
-**Let visitors grab your text, code snippets, and coupon codes with one click – no selecting, no right-clicking, no typos.**
+The Click To Copy Block plugin allows users to easily copy text or code snippets with a single click, enhancing engagement and simplifying content sharing on your WordPress site .
 
-[**Click To Copy**](https://bplugins.com/products/click-to-copy) | [**Documentation**](https://bplugins.com/docs/click-to-copy/) | [**Pricing**](https://bplugins.com/products/click-to-copy/pricing/) | [**Demos**](https://bplugins.com/products/click-to-copy/#demos)
+**[Click To Copy](https://bplugins.com/products/click-to-copy)** | **[Documentation](https://bplugins.com/docs/click-to-copy/)** | **[Demos](https://bplugins.com/products/click-to-copy/#demos)** | **[Pricing](https://bplugins.com/products/click-to-copy/pricing/)**
 
-### Why Click To Copy?
 
-Manually selecting and copying text on a website is fiddly – especially on mobile. **Click To Copy** adds a one-click copy button to any text or code snippet, improving user experience and encouraging engagement whether you share quotes, commands, API keys, or coupon codes.
 
-The block integrates seamlessly into the Gutenberg editor: add it to any page or post, paste your content, and pick a layout. Customization options let you tailor the appearance and behavior of the copy button to match your site's design, and the responsive layout keeps everything accessible on every device.
 
-### Free Features
 
-- **One-Click Copying:** Copy text, links, code, and more with a single click.
-- **Multiple Layouts:** Choose from Default, Form 1, Form 2, Form 3, and Form 4 to suit your content.
-- **Fully Customizable:** Show or hide elements and set custom colors.
-- **Built-in Templates:** Start from ready-made designs instead of a blank block.
-- **Link Support:** Make links copyable too.
-- **Typography Controls:** Adjust fonts to match your theme.
-- **Responsive Layout:** Works perfectly on desktop, tablet, and mobile.
-- **Easy to Use:** No configuration or coding required.
+## The best click-to-copy plugin for WordPress is here ★★★★★ ##
 
-### Pro Version
+The Click To Copy Block plugin is a versatile addition to your WordPress toolkit, designed to streamline content copying on your website. With this plugin, users can easily copy text or code snippets with a single click, improving user experience and encouraging engagement.
 
-Upgrade to [**Click To Copy Pro**](https://bplugins.com/products/click-to-copy/pricing/) for more design power and flexibility:
+This Gutenberg block seamlessly integrates into the WordPress editor, allowing you to effortlessly add the copy functionality to your pages or posts. Whether you're sharing quotes, code snippets, or any other text-based content, the Click To Copy Block simplifies the process for your visitors.
 
-- **Universal Shortcodes:** Embed click-to-copy anywhere and stay compatible with all page builders.
-- **15+ Ready-to-Use Themes:** Instantly restyle your copy blocks.
-- **7+ New Blocks:** Extra block variations for different content types.
-- **Advanced Styling:** Custom colors, background color, and fully customizable margin, padding, border radius, and borders.
+Customization options are available to tailor the appearance and behaviour of the copy button to suit your website's design and functionality requirements. Additionally, advanced features such as customizable copy text, copy protection, and analytics integration provide further flexibility and insight into user interactions.
 
-### How to Use
+The Click To Copy Block plugin is free to use and compatible with any standard WordPress theme. It is regularly updated to ensure compatibility with the latest WordPress versions and adheres to best practices for performance and security.
 
-1. Install and activate the **Click To Copy** plugin.
-2. Open the page or post where you want the copy button.
-3. Click the **+** button in the Gutenberg editor and search for **Click To Copy**.
-4. Select the **Click To Copy** block and add your content.
-5. Adjust the layout and style settings from the right sidebar, then publish.
+Enhance your WordPress site today with the Click To Copy Block plugin and empower your visitors to effortlessly copy and share your content with ease.
 
-### Use Cases
+---
 
-- **Bloggers & Course Creators:** Share quotes, prompts, and snippets readers can reuse instantly.
-- **Developers & Niche Sites:** Offer terminal commands, code blocks, and API keys with a copy button.
-- **eCommerce & Local Businesses:** Hand out coupon codes visitors can copy without mistakes.
-- **Startups & Personal Brands:** Make emails, addresses, and links effortless to share.
+=  Free Features =
 
-Liked this plugin? Want a new feature? [Add your feedback](https://wordpress.org/support/plugin/click-to-copy/ 'Add feedback').
+-  Fully customizable
+-  Set custom color
+-  Build-in templates
+-  Support links
+-  Typography 
+-  Responsive layout
+-  Easy to use
+
+=  Pro Features =
+-  Universal Shortcodes: Compatible with all page builders
+-  15+ Ready-to-Use themes
+-  Add 7+ new blocks.
+-  Fully customizable
+-  Set custom color,Background Color
+-  Fully customizable margin, padding, border radius, and borders
+-  Build-in templates
+-  Support links
+-  Typography 
+-  Responsive layout
+-  Easily embed click to copy anywhere using shortcodes.
+-  Easy to use
+-  Added 7+ New Blocks.
+
+
+###  CLICK-TO-COPY GAME-CHANGING FEATURES ###
+
+See the features that make Click-To-Copy the **Best Click-To-Copy for WordPress**
+
+- Copy text, links, codes, and more with just one click - Our plugin effortlessly handles various content duplication needs.
+- Customize your display with ease by showing/hiding as many elements as you want.
+- Choose from 4 layouts – Default, Form1, Form2, Form3, Form4 – to suit your preferences.
+- Seamlessly integrate our plugin with your WordPress setup for a smooth experience, no extensive modifications required.
+- Embrace mobile compatibility with our plugin, ensuring accessibility across all devices.
+- With ease of integration at its core, our plugin seamlessly meshes with your existing codebase, making it a top choice among developers.
+- Crafted with your site's search engine ranking in mind, our plugin ensures flawless SEO performance, safeguarding your online visibility.
+
+### Why Click-To-Copy is such a game-changer? ###
+
+* **Configure** — Setting up the plugin is a very simple process. Users can adjust various settings according to their needs. You can customize things using the user-friendly interface. Additionally, <a href="https://bplugins.com/docs/click-to-copy" target="_blank">**the documentation**</a> for the plugin is excellent and gives you a thorough rundown of each feature.
+
+* **Forms** — Users can choose from different forms based on their needs.
+
+* **Customize** — Users are able to change the appearance of various forms as per their requirements. Layout, typeface and color can all be changed. To further enhance the user experience, it is also possible to add and remove the most used custom fields
+
+* **Customer Service** — Our staff is always available to assist you. It's easy for users to <a href="https://bplugins.com/support" target="_blank">**ask questions**</a> and get quick answers.
+
+* **Updates** — With frequent updates, we bring the functionality and performance of the plugin up to date. Upgrading to newer versions is also easy, ensuring uninterrupted service.
+
+
+#### Click-To-Copy is perfect for: ####
+✔ Bloggers
+✔ Course Creators
+✔ Coaches / Trainers
+✔ eCommerce Store Owners
+✔ Niche Sites
+✔ Businesses
+✔ Local Businesses
+✔ Startups
+✔ Personal Brands
+✔ Real Estate Agents
+✔ Artists & Photographers
+✔ All WordPress Websites
+
+= How to use =
+This is a block plugin and can only be used in the Gutenberg Block Editor.
+
+- Go to the page/posts where you want to embed the click to copy.
+- Search click to copy by clicking on the + button on the Gutenberg block editor. 
+- Select Click To Copy block
+- Enjoy!
+
+= Feedback =
+- Liked that plugin? Hate it? Want a new feature? [Add a feedback](https://wordpress.org/support/plugin/click-to-copy/ 'Add feedback')
+
 
 == Installation ==
 
-**From your WordPress dashboard (recommended):**
+= From Gutenberg Editor: =
+1. Go to the WordPress Block/Gutenberg Editor
+2. Search For **click to copy**
+3. Click on the **click to copy** to add the block
 
-1. Go to **Plugins → Add New**.
-2. Search for **"Click To Copy"**.
-3. Click **Install Now**, then **Activate**.
-4. Add the **Click To Copy** block to any post or page in the Gutenberg editor.
+= Download & Upload: =
+1. Download the **click-to-copy** plugin (*.zip file*)
+2. In your admin area, go to the Plugins menu and click on **Add New**
+3. Click on **Upload Plugin** and choose the **`click-to-copy.zip`** file and click on **Install Now**
+4. Activate the plugin and Enjoy! 
 
-**Manual installation:**
+= Manually: =
+1. Download and upload the **click to copy** plugin to the **`/wp-content/plugins/`** directory
+2. Activate the plugin through the Plugins menu in WordPress
 
-1. Download the **click-to-copy** plugin (.zip file).
-2. In your admin area, go to **Plugins → Add New** and click **Upload Plugin**.
-3. Choose the `click-to-copy.zip` file and click **Install Now**.
-4. Activate the plugin, then add the block from the Gutenberg editor.
-
-Alternatively, upload the plugin folder to the `/wp-content/plugins/` directory and activate it through the **Plugins** menu in WordPress.
 
 == Frequently Asked Questions ==
 
-= Is Click To Copy free? =
+= Is Click To Copy Block free? =
 
-Yes, Click To Copy is a free Gutenberg block plugin. A Pro version with additional themes and blocks is also available.
+Yes, Click To Copy Block is a free Gutenberg block plugin.
 
-= Then why do I see $29? =
-
-The $29 is for the **Pro version** with advanced features. You can continue using the free version without upgrading.
+= Then why do I see $29? =  
+The $29 is for the **Pro version** with advanced features. You can continue using the free version without upgrading.  
 
 = Does it work with any WordPress theme? =
 
-Yes, it works with any standard WordPress theme.
+Yes, it will work with any standard WordPress theme.
 
 = Can I change block settings? =
 
-Yes, you can change all block settings from the Gutenberg block editor's right sidebar.
+Yes, you can change block settings from the Gutenberg block editor's right sidebar.
 
-= What kind of content can visitors copy? =
+= How many times can I reuse a block? =
 
-Text, links, code snippets, coupon codes, and more – the plugin handles various content duplication needs with a single click.
-
-= Does it work on mobile devices? =
-
-Yes. The block is responsive and mobile-compatible, so visitors can copy content on any device.
-
-= Can I use Click To Copy with page builders other than Gutenberg? =
-
-The free version is a Gutenberg block. The Pro version adds universal shortcodes that are compatible with all page builders.
-
-= How many times can I reuse the block? =
-
-You can use the block an unlimited number of times across your site.
+You can use unlimited times as you want.
 
 = Where can I get support? =
 
-You can post your questions on the [support forum here](https://wordpress.org/support/plugin/click-to-copy/).
+You can post your questions on the [support forum here](https://wordpress.org/support/plugin/click-to-copy/)
 
 == Screenshots ==
 
 1. Preview-1
 2. Preview-2
 3. Setting
-4. Terminal Install
+4. Terminal Install 
 5. Secret API Key
-6. Neon Coupon
-7. Palette Swatches
+6. Neon Coupon 
+7. Palette Swatches 
 8. Code Block
 9. Progress Ring
 10. ChatGPT Prompt
 
+ 
 == Changelog ==
+= 2.0.4 - 5 September, 2026 =
+* Added 7+ New Blocks
+
 = 2.0.3 - 8 July, 2026 =
 * Added compatibility with WordPress 7.0
 * Minor UI improvements
