@@ -10,7 +10,7 @@
     "copy to clipboard",
     "block"
   ],
-  "textdomain": "clipboard",
+  "textdomain": "click-to-copy",
   "attributes": {
     "align": {
       "type": "string",

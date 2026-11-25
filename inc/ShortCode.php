@@ -86,8 +86,8 @@ class CTC_Shortcode {
 
 	function manageCTCPostsColumns( $defaults ) {
 		unset( $defaults['date'] );
-		$defaults['shortcode'] = 'ShortCode';
-		$defaults['date'] = 'Date';
+		$defaults['shortcode'] = esc_html__( 'ShortCode', 'click-to-copy' );
+		$defaults['date'] = esc_html__( 'Date', 'click-to-copy' );
 		return $defaults;
 	}
 
@@ -95,7 +95,7 @@ class CTC_Shortcode {
 		if ( $column_name == 'shortcode' ) {
 			echo '<div class="bPlAdminShortcode" id="bPlAdminShortcode-' . esc_attr( $post_ID ) . '">
 				<input value="[ctc id=' . esc_attr( $post_ID ) . ']" onclick="copyBPlAdminShortcode(\'' . esc_attr( $post_ID ) . '\')">
-				<span class="tooltip">' . esc_html__( 'Copy To Clipboard', 'advanced-post-block' ) . '</span>
+				<span class="tooltip">' . esc_html__( 'Copy To Clipboard', 'click-to-copy' ) . '</span>
 			</div>';
 		}
 	}
@@ -110,7 +110,7 @@ class CTC_Shortcode {
 		if( 'edit.php' === $hook || 'post.php' === $hook ){
 			wp_enqueue_style( 'ctc-admin-post', CTC_DIR_URL . 'build/admin-post.css', [], CTC_PLUGIN_VERSION );
 			wp_enqueue_script( 'ctc-admin-post', CTC_DIR_URL . 'build/admin-post.js', [], CTC_PLUGIN_VERSION, true );
-			wp_set_script_translations( 'ctc-admin-post', 'advanced-post-block', CTC_DIR_PATH . 'languages' );
+			wp_set_script_translations( 'ctc-admin-post', 'click-to-copy', CTC_DIR_PATH . 'languages' );
 		}
 	}
 

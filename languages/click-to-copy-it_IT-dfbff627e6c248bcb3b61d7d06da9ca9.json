@@ -1,0 +1,395 @@
+{
+  "translation-revision-date": "2026-09-14T08:32:11.638Z",
+  "generator": "node-i18n-gen",
+  "domain": "click-to-copy",
+  "locale_data": {
+    "click-to-copy": {
+      "": {
+        "domain": "click-to-copy",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "it_IT"
+      },
+      "Click To Copy": [
+        "Click To Copy"
+      ],
+      "Add New": [
+        "Aggiungi nuovo"
+      ],
+      "Copy To Clipboard": [
+        "Copia negli appunti"
+      ],
+      "Welcome": [
+        "Benvenuto"
+      ],
+      "Blocks": [
+        "Blocchi"
+      ],
+      "Demos": [
+        "Dimostrazioni"
+      ],
+      "Pricing": [
+        "Prezzi"
+      ],
+      "Feature Comparison": [
+        "Feature Comparison"
+      ],
+      "Settings": [
+        "Impostazioni"
+      ],
+      "Copied Successfully!": [
+        "Copiato con successo!"
+      ],
+      "Click to Copy": [
+        "Clicca per copiare"
+      ],
+      "Terminal Install": [
+        "Terminal Install"
+      ],
+      "Secret API Key": [
+        "Secret API Key"
+      ],
+      "Neon Coupon": [
+        "Neon Coupon"
+      ],
+      "Palette Swatches": [
+        "Palette Swatches"
+      ],
+      "Code Block": [
+        "Code Block"
+      ],
+      "Progress Ring": [
+        "Progress Ring"
+      ],
+      "ChatGPT Prompt": [
+        "ChatGPT Prompt"
+      ],
+      "Click To Copy Copy Text or Code to Clipboard Instantly": [
+        "Click To Copy Copy Text or Code to Clipboard Instantly"
+      ],
+      "The Click To Copy Block plugin allows users to easily copy text or code snippets with a single click, enhancing engagement and simplifying content sharing on your WordPress site .": [
+        "The Click To Copy Block plugin allows users to easily copy text or code snippets with a single click, enhancing engagement and simplifying content sharing on your WordPress site ."
+      ],
+      "Start Now": [
+        "Inizia ora"
+      ],
+      "One-Click Copy": [
+        "One-Click Copy"
+      ],
+      "Shortcode": [
+        "Shortcode"
+      ],
+      "15+ Themes": [
+        "15+ Themes"
+      ],
+      "Features": [
+        "Features"
+      ],
+      "Gutenberg": [
+        "Gutenberg"
+      ],
+      "Add the Block": [
+        "Add the Block"
+      ],
+      "Open the block editor. Click <strong>+</strong> or type <strong>/Click To Copy</strong>.": [
+        "Open the block editor. Click <strong>+</strong> or type <strong>/Click To Copy</strong>."
+      ],
+      "Open Editor": [
+        "Open Editor"
+      ],
+      "Pick a Theme": [
+        "Pick a Theme"
+      ],
+      "Choose a default style or one of the <strong>15+ ready-made themes</strong>.": [
+        "Choose a default style or one of the <strong>15+ ready-made themes</strong>."
+      ],
+      "Add Your Content": [
+        "Add Your Content"
+      ],
+      "Enter the text or code snippet you want visitors to copy with one click.": [
+        "Enter the text or code snippet you want visitors to copy with one click."
+      ],
+      "Style & Publish": [
+        "Style & Publish"
+      ],
+      "Adjust the copy icon, label, colors, spacing, and hover effects, then publish.": [
+        "Adjust the copy icon, label, colors, spacing, and hover effects, then publish."
+      ],
+      "Create a ShortCode": [
+        "Create a ShortCode"
+      ],
+      "Go to <strong>Click To Copy</strong> in your admin menu and click <strong>Add New</strong>.": [
+        "Go to <strong>Click To Copy</strong> in your admin menu and click <strong>Add New</strong>."
+      ],
+      "Build & Publish": [
+        "Build & Publish"
+      ],
+      "Add your content, configure the block, and <strong>Publish</strong> the post.": [
+        "Add your content, configure the block, and <strong>Publish</strong> the post."
+      ],
+      "Copy the Shortcode": [
+        "Copy the Shortcode"
+      ],
+      "Go to <strong>Click To Copy -> ShortCodes</strong> to find and copy the shortcode (e.g. <code>[ctc id=\\\"123\\\"]</code>).": [
+        "Go to <strong>Click To Copy -> ShortCodes</strong> to find and copy the shortcode (e.g. <code>[ctc id=\\\"123\\\"]</code>)."
+      ],
+      "All ShortCodes": [
+        "All ShortCodes"
+      ],
+      "Paste & Display": [
+        "Paste & Display"
+      ],
+      "Paste the shortcode into any post, page, widget, or page builder layout.": [
+        "Paste the shortcode into any post, page, widget, or page builder layout."
+      ],
+      "Elementor": [
+        "Elementor"
+      ],
+      "Go to <strong>Click To Copy -> Add New</strong> to build and publish a snippet, then copy its shortcode.": [
+        "Go to <strong>Click To Copy -> Add New</strong> to build and publish a snippet, then copy its shortcode."
+      ],
+      "Edit with Elementor": [
+        "Edit with Elementor"
+      ],
+      "Open any post or page in the <strong>Elementor</strong> editor.": [
+        "Open any post or page in the <strong>Elementor</strong> editor."
+      ],
+      "Add Shortcode Widget": [
+        "Add Shortcode Widget"
+      ],
+      "Search for the <strong>Shortcode</strong> widget in the Elementor elements panel and drag it into your layout.": [
+        "Search for the <strong>Shortcode</strong> widget in the Elementor elements panel and drag it into your layout."
+      ],
+      "Paste Shortcode": [
+        "Paste Shortcode"
+      ],
+      "Paste your shortcode (e.g., <code>[ctc id=\\\"123\\\"]</code>) into the widget input field and save your changes.": [
+        "Paste your shortcode (e.g., <code>[ctc id=\\\"123\\\"]</code>) into the widget input field and save your changes."
+      ],
+      "PHP": [
+        "PHP"
+      ],
+      "Get the ID": [
+        "Get the ID"
+      ],
+      "Go to <strong>Click To Copy -> ShortCodes</strong> and note the <strong>ID</strong> of the snippet you want to embed.": [
+        "Go to <strong>Click To Copy -> ShortCodes</strong> and note the <strong>ID</strong> of the snippet you want to embed."
+      ],
+      "Copy PHP Function": [
+        "Copy PHP Function"
+      ],
+      "Copy the WordPress <code>do_shortcode</code> function: <pre><code>&lt;?php echo do_shortcode('[ctc id=\\\"YOUR_ID\\\"]'); ?&gt;</code></pre>": [
+        "Copy the WordPress <code>do_shortcode</code> function: <pre><code>&lt;?php echo do_shortcode('[ctc id=\\\"YOUR_ID\\\"]'); ?&gt;</code></pre>"
+      ],
+      "Insert in Template": [
+        "Insert in Template"
+      ],
+      "Open your theme or template files (e.g., <code>single.php</code>, <code>page.php</code>) in an editor.": [
+        "Open your theme or template files (e.g., <code>single.php</code>, <code>page.php</code>) in an editor."
+      ],
+      "Replace ID & Save": [
+        "Replace ID & Save"
+      ],
+      "Paste the code into your PHP file and replace <code>YOUR_ID</code> with the actual ID of your snippet.": [
+        "Paste the code into your PHP file and replace <code>YOUR_ID</code> with the actual ID of your snippet."
+      ],
+      "<strong>Update:</strong> Add Notice": [
+        "<strong>Update:</strong> Add Notice"
+      ],
+      "<strong>New:</strong>Added 7+ New Blocks": [
+        "<strong>New:</strong>Added 7+ New Blocks"
+      ],
+      "<strong>Update:</strong> Added compatibility with WordPress 7.0": [
+        "<strong>Update:</strong> Added compatibility with WordPress 7.0"
+      ],
+      "<strong>Update:</strong>  Minor UI improvements.": [
+        "<strong>Update:</strong>  Minor UI improvements."
+      ],
+      "<strong>Update:</strong> Added a modern and intuitive dashboard layout.": [
+        "<strong>Update:</strong> Added a modern and intuitive dashboard layout."
+      ],
+      "<strong>New:</strong> Added 15+ stylish themes.": [
+        "<strong>New:</strong> Added 15+ stylish themes."
+      ],
+      "View More Changelogs": [
+        "View More Changelogs"
+      ],
+      "Universal Shortcodes – Works with all page builders": [
+        "Universal Shortcodes – Works with all page builders"
+      ],
+      "15+ Ready-to-Use Themes": [
+        "15+ Ready-to-Use Themes"
+      ],
+      "Customizable Copy Icon": [
+        "Customizable Copy Icon"
+      ],
+      "Icon Size Control": [
+        "Icon Size Control"
+      ],
+      "Custom Label & Typography": [
+        "Custom Label & Typography"
+      ],
+      "Background Customization": [
+        "Background Customization"
+      ],
+      "Padding & Spacing Options": [
+        "Padding & Spacing Options"
+      ],
+      "Border & Radius Control": [
+        "Border & Radius Control"
+      ],
+      "Box Shadow & Hover Shadow": [
+        "Box Shadow & Hover Shadow"
+      ],
+      "Responsive Design": [
+        "Responsive Design"
+      ],
+      "One-Click Copy Functionality": [
+        "One-Click Copy Functionality"
+      ],
+      "Added 7+ New Blocks.": [
+        "Added 7+ New Blocks."
+      ],
+      "Default": [
+        "Predefinito"
+      ],
+      "Theme-1": [
+        "Tema 1"
+      ],
+      "Theme-2": [
+        "Tema 2"
+      ],
+      "Theme-3": [
+        "Tema 3"
+      ],
+      "Theme-4": [
+        "Tema 4"
+      ],
+      "Theme-5": [
+        "Tema 5"
+      ],
+      "Theme-6": [
+        "Theme-6"
+      ],
+      "Theme-7": [
+        "Theme-7"
+      ],
+      "Theme-8": [
+        "Theme-8"
+      ],
+      "Theme-9": [
+        "Theme-9"
+      ],
+      "Theme-10": [
+        "Theme-10"
+      ],
+      "Theme-11": [
+        "Theme-11"
+      ],
+      "Theme-12": [
+        "Theme-12"
+      ],
+      "Theme-13": [
+        "Theme-13"
+      ],
+      "Theme-14": [
+        "Theme-14"
+      ],
+      "Theme-15": [
+        "Theme-15"
+      ],
+      "Terminal-Install": [
+        "Terminal-Install"
+      ],
+      "Buy Now ➜": [
+        "Buy Now ➜"
+      ],
+      "The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying": [
+        "The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying"
+      ],
+      "click to copy": [
+        "click to copy"
+      ],
+      "copy to clipboard": [
+        "copy to clipboard"
+      ],
+      "block": [
+        "block"
+      ],
+      "Copy the shortcode and use it anywhere.": [
+        "Copy the shortcode and use it anywhere."
+      ],
+      "Title Here": [
+        "Titolo qui"
+      ],
+      "Copied": [
+        "Copiato"
+      ],
+      "Input your content": [
+        "Inserisci il tuo contenuto"
+      ],
+      "Input": [
+        "Input"
+      ],
+      "Content": [
+        "Contenuto"
+      ],
+      "Elements": [
+        "Elementi"
+      ],
+      "Label": [
+        "Etichetta"
+      ],
+      "Icon": [
+        "Icona"
+      ],
+      "Text": [
+        "Testo"
+      ],
+      "Select a Themes": [
+        "Select a Themes"
+      ],
+      "Select Form": [
+        "Select Form"
+      ],
+      "Typography": [
+        "Tipografia"
+      ],
+      "Color": [
+        "Colore"
+      ],
+      "Colors": [
+        "Colori"
+      ],
+      "Padding": [
+        "Imbottitura"
+      ],
+      "Border": [
+        "Bordo"
+      ],
+      "Button": [
+        "Pulsante"
+      ],
+      "Hover content": [
+        "Hover content"
+      ],
+      "Copy": [
+        "Copia"
+      ],
+      "Click to copy": [
+        "Clicca per copiare"
+      ],
+      "Vertical": [
+        "Vertical"
+      ],
+      "Horizontal": [
+        "Horizontal"
+      ],
+      "General": [
+        "Generale"
+      ],
+      "Style": [
+        "Stile"
+      ]
+    }
+  }
+}

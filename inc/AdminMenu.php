@@ -17,8 +17,8 @@ class CTCAdminMenu {
 
 	
 		add_menu_page(
-			__('Click To Copy - bPlugins', 'click-to-copy'),
-			__('Click To Copy', 'click-to-copy'),
+			esc_html__('Click To Copy - bPlugins', 'click-to-copy'),
+			esc_html__('Click To Copy', 'click-to-copy'),
 			'manage_options',
 			'click-to-copy-dashboard',
 			'',
@@ -27,8 +27,8 @@ class CTCAdminMenu {
 		);
 		add_submenu_page(
 			'click-to-copy-dashboard',
-			__('Help And Demo - bPlugins', 'click-to-copy'),
-			__('Help And Demo', 'click-to-copy'),
+			esc_html__('Help And Demo - bPlugins', 'click-to-copy'),
+			esc_html__('Help And Demo', 'click-to-copy'),
 			'manage_options',
 			'click-to-copy-dashboard',
 			[$this, 'renderDashboardPage'],
