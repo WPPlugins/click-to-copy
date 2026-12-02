@@ -8,13 +8,7 @@ if ( ! class_exists( 'ctc_PromoBanner' ) ) {
 
     class ctc_PromoBanner {
 
-        const DISMISSED_KEY   = 'ctc_promo_banner_dismissed_permanent';
-        const EXPIRATION_DATE = '2026-12-05 23:59:59';
-
-        /**
-         * Click To Copy pricing URL.
-         */
-        const COUPON_URL = 'https://bplugins.com/products/click-to-copy/pricing/?utm_source=admin&utm_medium=dashboard&utm_campaign=bfcm2026';
+        const DISMISSED_KEY = 'ctc_promo_banner_dismissed_permanent';
 
         public function __construct() {
 
@@ -64,36 +58,22 @@ if ( ! class_exists( 'ctc_PromoBanner' ) ) {
         }
 
         /**
-         * Check whether the promotional campaign has expired.
-         */
-        private function is_expired(): bool {
-
-            $expiry_timestamp = strtotime( self::EXPIRATION_DATE );
-
-            $current_time = current_time( 'timestamp' );
-
-            return $current_time > $expiry_timestamp;
-        }
-
-        /**
          * Determine whether the banner should be skipped.
          */
         private function should_skip(): bool {
+
+            // Hide when the sale has ended or the site is on Pro.
+            if ( ! \CTC\Admin\Deal::isActive() ) {
+                return true;
+            }
 
             // Only show inside Click To Copy admin screens.
             if ( ! $this->is_plugin_screen() ) {
                 return true;
             }
 
-            // Hide after December 5, 2026.
-            if ( $this->is_expired() ) {
-                return true;
-            }
-
-            // Hardcoded Free version check.
-            $is_premium = false;
-
-            if ( $is_premium ) {
+            // Not on the sale page itself.
+            if ( isset( $_GET['page'] ) && \CTC\Admin\Deal::SLUG === sanitize_key( wp_unslash( $_GET['page'] ) ) ) {
                 return true;
             }
 
@@ -395,7 +375,7 @@ if ( ! class_exists( 'ctc_PromoBanner' ) ) {
                 return;
             }
 
-            $coupon_url = esc_url( self::COUPON_URL );
+            $coupon_url = esc_url( \CTC\Admin\Deal::url() );
 
             // Click To Copy WordPress.org icon.
             $icon_url = 'https://ps.w.org/click-to-copy/assets/icon.svg';
@@ -429,9 +409,12 @@ if ( ! class_exists( 'ctc_PromoBanner' ) ) {
 
                             <span>
                                 <?php
-                                esc_html_e(
-                                    'Click To Copy Biggest Black Friday Sale Is Live – Save Up to 45%!',
-                                    'click-to-copy'
+                                echo esc_html(
+                                    sprintf(
+                                        /* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+                                        __( 'Click To Copy Biggest Black Friday Sale Is Live – Save %s!', 'click-to-copy' ),
+                                        \CTC\Admin\Deal::offText()
+                                    )
                                 );
                                 ?>
                             </span>
@@ -479,8 +462,6 @@ if ( ! class_exists( 'ctc_PromoBanner' ) ) {
 
                     <a
                         href="<?php echo $coupon_url; ?>"
-                        target="_blank"
-                        rel="noopener noreferrer"
                         class="ctc-btn-cta"
                     >
                         <?php esc_html_e( 'Unlock PRO Features →', 'click-to-copy' ); ?>

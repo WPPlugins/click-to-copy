@@ -4,12 +4,12 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: click to copy, copy to clipboard, one click copying, copy button , Gutenberg block
 Requires at least: 6.5
 Tested up to: 7.1
-Stable tag: 2.0.6
+Stable tag: 2.0.7
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying .
+The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying.
 
 == Description ==
 
@@ -170,6 +170,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
  
 == Changelog ==
+= 2.0.7 - 02 December, 2026 =
+* Added a Black Friday deal page with live sale prices; the promotional banner and plugin action link now open it.
+
 = 2.0.6 =
 * Added Black Friday & Cyber Monday (BFCM) promotional banner.
 

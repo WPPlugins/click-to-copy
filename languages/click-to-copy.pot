@@ -2,57 +2,128 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Click to Copy 2.0.5\n"
+"Project-Id-Version: Click to Copy 2.0.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/click-to-copy\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-14T08:32:11.635Z\n"
+"POT-Creation-Date: 2026-12-02T03:17:10+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: node-i18n-gen\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: click-to-copy\n"
 
-#: click-to-copy-block.php:161
-#: click-to-copy-block.php:161
+#. Plugin Name of the plugin
+#: click-to-copy-block.php
+#: build/admin-dashboard.js:2
+#: src/admin/utils/blocks.js:16
+msgid "Click to Copy"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: click-to-copy-block.php
+msgid "https://wordpress.org/plugins/click-to-copy/"
+msgstr ""
+
+#. Description of the plugin
+#: click-to-copy-block.php
+msgid "The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying."
+msgstr ""
+
+#. Author of the plugin
+#: click-to-copy-block.php
+msgid "bPlugins"
+msgstr ""
+
+#. Author URI of the plugin
+#: click-to-copy-block.php
+msgid "http://bplugins.com"
+msgstr ""
+
+#: click-to-copy-block.php:163
 msgid "Invalid security token."
 msgstr ""
 
-#: click-to-copy-block.php:165
-#: click-to-copy-block.php:165
+#: click-to-copy-block.php:167
 msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: click-to-copy-block.php:176
-#: click-to-copy-block.php:176
+#: click-to-copy-block.php:178
 msgid "Data deletion enabled."
 msgstr ""
 
-#: click-to-copy-block.php:177
-#: click-to-copy-block.php:177
+#: click-to-copy-block.php:179
 msgid "Data will be preserved on uninstall."
 msgstr ""
 
-#: inc/AdminMenu.php:20
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: click-to-copy-block.php:198
+#, php-format
+msgid "Get Pro Now and Save %s in this BFCM!"
+msgstr ""
+
+#: click-to-copy-block.php:209
+msgid "Upgrade to Pro"
+msgstr ""
+
 #: inc/AdminMenu.php:20
 msgid "Click To Copy - bPlugins"
 msgstr ""
 
 #: inc/AdminMenu.php:21
-#: inc/AdminMenu.php:21
+#: inc/class-ctc-promo-banner.php:393
+#: inc/class-ctc-promo-banner.php:397
+#: build/admin-dashboard.js:2
 #: src/admin/utils/data.js:12
+#: src/admin/utils/data.js:59
 msgid "Click To Copy"
 msgstr ""
 
-#: inc/AdminMenu.php:30
 #: inc/AdminMenu.php:30
 msgid "Help And Demo - bPlugins"
 msgstr ""
 
 #: inc/AdminMenu.php:31
-#: inc/AdminMenu.php:31
 msgid "Help And Demo"
+msgstr ""
+
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: inc/class-ctc-promo-banner.php:415
+#, php-format
+msgid "Click To Copy Biggest Black Friday Sale Is Live – Save %s!"
+msgstr ""
+
+#: inc/class-ctc-promo-banner.php:427
+msgid "Create beautiful copy-to-clipboard blocks with customizable styles, toast notifications, and advanced copy features for your WordPress content."
+msgstr ""
+
+#: inc/class-ctc-promo-banner.php:439
+msgid "Custom Toast Notifications"
+msgstr ""
+
+#: inc/class-ctc-promo-banner.php:444
+msgid "Advanced Copy Modes"
+msgstr ""
+
+#: inc/class-ctc-promo-banner.php:449
+msgid "Multiple Style Presets"
+msgstr ""
+
+#: inc/class-ctc-promo-banner.php:454
+msgid "Priority Support"
+msgstr ""
+
+#: inc/class-ctc-promo-banner.php:467
+msgid "Unlock PRO Features →"
+msgstr ""
+
+#: inc/class-ctc-promo-banner.php:477
+msgid "Dismiss"
+msgstr ""
+
+#: inc/class-ctc-promo-banner.php:478
+msgid "Dismiss banner"
 msgstr ""
 
 #: inc/ShortCode.php:20
@@ -61,13 +132,13 @@ msgstr ""
 
 #: inc/ShortCode.php:21
 #: inc/ShortCode.php:89
-#: inc/ShortCode.php:89
 msgid "ShortCode"
 msgstr ""
 
 #: inc/ShortCode.php:22
-#: src/admin/utils/data.js:93
-#: src/admin/utils/data.js:121
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:142
+#: src/admin/utils/data.js:170
 msgid "Add New"
 msgstr ""
 
@@ -92,439 +163,653 @@ msgid "Search ShortCodes"
 msgstr ""
 
 #: inc/ShortCode.php:28
-msgid "Sorry, we couldn\'t find the ShortCode you are looking for."
+msgid "Sorry, we couldn't find the ShortCode you are looking for."
 msgstr ""
 
-#: inc/ShortCode.php:90
 #: inc/ShortCode.php:90
 msgid "Date"
 msgstr ""
 
 #: inc/ShortCode.php:98
-#: inc/ShortCode.php:98
-#: src/admin/post.js:11
+#: build/admin-post.js:1
 #: src/admin/post.js:11
 #: src/Components/Backend/ClipBoard.js:33
 #: src/Components/Backend/ClipBoard.js:68
 msgid "Copy To Clipboard"
 msgstr ""
 
+#. translators: %d: Lifetime discount percentage.
+#: includes/admin/Deal.php:92
+#, php-format
+msgid "up to %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: includes/admin/Deal.php:94
+#, php-format
+msgid "%d%%"
+msgstr ""
+
+#. translators: %d: Lifetime discount percentage.
+#: includes/admin/Deal.php:121
+#, php-format
+msgid "UP TO %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: includes/admin/Deal.php:123
+#, php-format
+msgid "%d%% OFF"
+msgstr ""
+
+#: includes/admin/Deal.php:127
+msgid "Black Friday Deal"
+msgstr ""
+
+#: includes/admin/Deal.php:128
+msgid "Black Friday"
+msgstr ""
+
+#: build/admin-dashboard.js:2
 #: src/admin/Components/Layout.js:7
 msgid "Welcome"
 msgstr ""
 
+#: build/admin-dashboard.js:2
 #: src/admin/Components/Layout.js:8
 msgid "Blocks"
 msgstr ""
 
+#: build/admin-dashboard.js:2
 #: src/admin/Components/Layout.js:9
 msgid "Demos"
 msgstr ""
 
+#: build/admin-dashboard.js:2
 #: src/admin/Components/Layout.js:10
 msgid "Pricing"
 msgstr ""
 
+#: build/admin-dashboard.js:2
 #: src/admin/Components/Layout.js:11
 msgid "Feature Comparison"
 msgstr ""
 
+#: build/admin-dashboard.js:2
 #: src/admin/Components/Layout.js:12
 msgid "Settings"
 msgstr ""
 
-#: src/admin/post.js:9
-#: src/admin/post.js:9
-#: src/Components/Backend/ClipBoard.js:25
-msgid "Copied Successfully!"
-msgstr ""
-
-#: src/admin/utils/blocks.js:16
-#: src/block.json:5
-msgid "Click to Copy"
-msgstr ""
-
-#: src/admin/utils/blocks.js:23
-msgid "Terminal Install"
-msgstr ""
-
-#: src/admin/utils/blocks.js:29
-#: src/admin/utils/data.js:339
-msgid "Secret API Key"
-msgstr ""
-
-#: src/admin/utils/blocks.js:35
-#: src/admin/utils/data.js:345
-msgid "Neon Coupon"
-msgstr ""
-
-#: src/admin/utils/blocks.js:41
-#: src/admin/utils/data.js:351
-msgid "Palette Swatches"
-msgstr ""
-
-#: src/admin/utils/blocks.js:47
-#: src/admin/utils/data.js:358
-msgid "Code Block"
-msgstr ""
-
-#: src/admin/utils/blocks.js:53
-#: src/admin/utils/data.js:365
-msgid "Progress Ring"
-msgstr ""
-
-#: src/admin/utils/blocks.js:59
-#: src/admin/utils/data.js:371
-msgid "ChatGPT Prompt"
-msgstr ""
-
+#: build/admin-dashboard.js:2
 #: src/admin/utils/data.js:13
 msgid "Click To Copy Copy Text or Code to Clipboard Instantly"
 msgstr ""
 
+#: build/admin-dashboard.js:2
 #: src/admin/utils/data.js:15
 msgid "The Click To Copy Block plugin allows users to easily copy text or code snippets with a single click, enhancing engagement and simplifying content sharing on your WordPress site ."
 msgstr ""
 
+#: build/admin-dashboard.js:2
 #: src/admin/utils/data.js:44
 msgid "Start Now"
 msgstr ""
 
-#: src/admin/utils/data.js:52
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:68
+msgid "Black Friday · Cyber Monday"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:73
+msgid "You are on the free version. Upgrade at our lowest price of the year and unlock 15+ ready-made themes, a custom copy icon and shortcodes that work anywhere."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:79
+msgid "15+ Ready-Made Themes"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:79
+msgid "Polished designs ready to drop into any page"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:80
+msgid "Custom Copy Icon"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:80
+msgid "Swap the default icon for one that fits your brand"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:81
+msgid "Adjustable Icon Size"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:81
+msgid "Scale the copy icon to suit any layout"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:82
+msgid "Background Styling"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:82
+msgid "Full control over colours and backgrounds"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:83
+msgid "Shadow & Hover Effects"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:83
+msgid "Add depth with box and hover shadows"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:84
+msgid "Shortcode Anywhere"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:84
+msgid "Works in Elementor, widgets and PHP templates"
+msgstr ""
+
+#. translators: %s: Last day of the sale.
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:92
+#, js-format
+msgid "Sale ends %s. Prices are in USD."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:101
 msgid "One-Click Copy"
 msgstr ""
 
-#: src/admin/utils/data.js:52
-#: src/admin/utils/data.js:87
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:101
+#: src/admin/utils/data.js:136
 msgid "Shortcode"
 msgstr ""
 
-#: src/admin/utils/data.js:52
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:101
 msgid "15+ Themes"
 msgstr ""
 
-#: src/admin/utils/data.js:53
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:102
 msgid "Features"
 msgstr ""
 
-#: src/admin/utils/data.js:60
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:109
 msgid "Gutenberg"
 msgstr ""
 
-#: src/admin/utils/data.js:64
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:113
 msgid "Add the Block"
 msgstr ""
 
-#: src/admin/utils/data.js:65
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:114
 msgid "Open the block editor. Click <strong>+</strong> or type <strong>/Click To Copy</strong>."
 msgstr ""
 
-#: src/admin/utils/data.js:66
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:115
 msgid "Open Editor"
 msgstr ""
 
-#: src/admin/utils/data.js:70
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:119
 msgid "Pick a Theme"
 msgstr ""
 
-#: src/admin/utils/data.js:71
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:120
 msgid "Choose a default style or one of the <strong>15+ ready-made themes</strong>."
 msgstr ""
 
-#: src/admin/utils/data.js:75
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:124
 msgid "Add Your Content"
 msgstr ""
 
-#: src/admin/utils/data.js:76
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:125
 msgid "Enter the text or code snippet you want visitors to copy with one click."
 msgstr ""
 
-#: src/admin/utils/data.js:80
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:129
 msgid "Style & Publish"
 msgstr ""
 
-#: src/admin/utils/data.js:81
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:130
 msgid "Adjust the copy icon, label, colors, spacing, and hover effects, then publish."
 msgstr ""
 
-#: src/admin/utils/data.js:91
-#: src/admin/utils/data.js:119
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:140
+#: src/admin/utils/data.js:168
 msgid "Create a ShortCode"
 msgstr ""
 
-#: src/admin/utils/data.js:92
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:141
 msgid "Go to <strong>Click To Copy</strong> in your admin menu and click <strong>Add New</strong>."
 msgstr ""
 
-#: src/admin/utils/data.js:97
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:146
 msgid "Build & Publish"
 msgstr ""
 
-#: src/admin/utils/data.js:98
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:147
 msgid "Add your content, configure the block, and <strong>Publish</strong> the post."
 msgstr ""
 
-#: src/admin/utils/data.js:102
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:151
 msgid "Copy the Shortcode"
 msgstr ""
 
-#: src/admin/utils/data.js:103
-msgid "Go to <strong>Click To Copy -> ShortCodes</strong> to find and copy the shortcode (e.g. <code>[ctc id=\\"123\\"]</code>)."
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:152
+msgid "Go to <strong>Click To Copy -> ShortCodes</strong> to find and copy the shortcode (e.g. <code>[ctc id=\"123\"]</code>)."
 msgstr ""
 
-#: src/admin/utils/data.js:104
-#: src/admin/utils/data.js:148
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:153
+#: src/admin/utils/data.js:197
 msgid "All ShortCodes"
 msgstr ""
 
-#: src/admin/utils/data.js:108
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:157
 msgid "Paste & Display"
 msgstr ""
 
-#: src/admin/utils/data.js:109
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:158
 msgid "Paste the shortcode into any post, page, widget, or page builder layout."
 msgstr ""
 
-#: src/admin/utils/data.js:115
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:164
 msgid "Elementor"
 msgstr ""
 
-#: src/admin/utils/data.js:120
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:169
 msgid "Go to <strong>Click To Copy -> Add New</strong> to build and publish a snippet, then copy its shortcode."
 msgstr ""
 
-#: src/admin/utils/data.js:125
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:174
 msgid "Edit with Elementor"
 msgstr ""
 
-#: src/admin/utils/data.js:126
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:175
 msgid "Open any post or page in the <strong>Elementor</strong> editor."
 msgstr ""
 
-#: src/admin/utils/data.js:130
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:179
 msgid "Add Shortcode Widget"
 msgstr ""
 
-#: src/admin/utils/data.js:131
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:180
 msgid "Search for the <strong>Shortcode</strong> widget in the Elementor elements panel and drag it into your layout."
 msgstr ""
 
-#: src/admin/utils/data.js:135
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:184
 msgid "Paste Shortcode"
 msgstr ""
 
-#: src/admin/utils/data.js:136
-msgid "Paste your shortcode (e.g., <code>[ctc id=\\"123\\"]</code>) into the widget input field and save your changes."
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:185
+msgid "Paste your shortcode (e.g., <code>[ctc id=\"123\"]</code>) into the widget input field and save your changes."
 msgstr ""
 
-#: src/admin/utils/data.js:142
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:191
 msgid "PHP"
 msgstr ""
 
-#: src/admin/utils/data.js:146
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:195
 msgid "Get the ID"
 msgstr ""
 
-#: src/admin/utils/data.js:147
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:196
 msgid "Go to <strong>Click To Copy -> ShortCodes</strong> and note the <strong>ID</strong> of the snippet you want to embed."
 msgstr ""
 
-#: src/admin/utils/data.js:152
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:201
 msgid "Copy PHP Function"
 msgstr ""
 
-#: src/admin/utils/data.js:153
-msgid "Copy the WordPress <code>do_shortcode</code> function: <pre><code>&lt;?php echo do_shortcode('[ctc id=\\"YOUR_ID\\"]'); ?&gt;</code></pre>"
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:202
+msgid "Copy the WordPress <code>do_shortcode</code> function: <pre><code>&lt;?php echo do_shortcode('[ctc id=\"YOUR_ID\"]'); ?&gt;</code></pre>"
 msgstr ""
 
-#: src/admin/utils/data.js:157
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:206
 msgid "Insert in Template"
 msgstr ""
 
-#: src/admin/utils/data.js:158
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:207
 msgid "Open your theme or template files (e.g., <code>single.php</code>, <code>page.php</code>) in an editor."
 msgstr ""
 
-#: src/admin/utils/data.js:162
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:211
 msgid "Replace ID & Save"
 msgstr ""
 
-#: src/admin/utils/data.js:163
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:212
 msgid "Paste the code into your PHP file and replace <code>YOUR_ID</code> with the actual ID of your snippet."
 msgstr ""
 
-#: src/admin/utils/data.js:177
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:225
+msgid "<strong>New:</strong> Added a Black Friday deal page with live sale prices; the promotional banner and plugin action link now open it."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:232
+msgid "<strong>Update</strong>: Added Black Friday & Cyber Monday (BFCM) promotional banner."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:239
 msgid "<strong>Update:</strong> Add Notice"
 msgstr ""
 
-#: src/admin/utils/data.js:184
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:246
 msgid "<strong>New:</strong>Added 7+ New Blocks"
 msgstr ""
 
-#: src/admin/utils/data.js:191
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:253
 msgid "<strong>Update:</strong> Added compatibility with WordPress 7.0"
 msgstr ""
 
-#: src/admin/utils/data.js:192
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:254
 msgid "<strong>Update:</strong>  Minor UI improvements."
 msgstr ""
 
-#: src/admin/utils/data.js:200
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:262
 msgid "<strong>Update:</strong> Added a modern and intuitive dashboard layout."
 msgstr ""
 
-#: src/admin/utils/data.js:207
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:269
 msgid "<strong>New:</strong> Added 15+ stylish themes."
 msgstr ""
 
-#: src/admin/utils/data.js:212
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:274
 msgid "View More Changelogs"
 msgstr ""
 
-#: src/admin/utils/data.js:216
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:278
 msgid "Universal Shortcodes – Works with all page builders"
 msgstr ""
 
-#: src/admin/utils/data.js:217
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:279
 msgid "15+ Ready-to-Use Themes"
 msgstr ""
 
-#: src/admin/utils/data.js:218
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:280
 msgid "Customizable Copy Icon"
 msgstr ""
 
-#: src/admin/utils/data.js:219
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:281
 msgid "Icon Size Control"
 msgstr ""
 
-#: src/admin/utils/data.js:220
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:282
 msgid "Custom Label & Typography"
 msgstr ""
 
-#: src/admin/utils/data.js:221
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:283
 msgid "Background Customization"
 msgstr ""
 
-#: src/admin/utils/data.js:222
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:284
 msgid "Padding & Spacing Options"
 msgstr ""
 
-#: src/admin/utils/data.js:223
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:285
 msgid "Border & Radius Control"
 msgstr ""
 
-#: src/admin/utils/data.js:224
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:286
 msgid "Box Shadow & Hover Shadow"
 msgstr ""
 
-#: src/admin/utils/data.js:225
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:287
 msgid "Responsive Design"
 msgstr ""
 
-#: src/admin/utils/data.js:226
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:288
 msgid "One-Click Copy Functionality"
 msgstr ""
 
-#: src/admin/utils/data.js:227
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:289
 msgid "Added 7+ New Blocks."
 msgstr ""
 
-#: src/admin/utils/data.js:237
+#: build/admin-dashboard.js:2
+#: build/view.js:1
+#: src/admin/utils/data.js:299
 #: src/utils/functions.js:684
 #: src/utils/options.js:8
 msgid "Default"
 msgstr ""
 
-#: src/admin/utils/data.js:243
+#: build/admin-dashboard.js:2
+#: build/view.js:1
+#: src/admin/utils/data.js:305
 #: src/utils/functions.js:692
 #: src/utils/options.js:9
 msgid "Theme-1"
 msgstr ""
 
-#: src/admin/utils/data.js:249
+#: build/admin-dashboard.js:2
+#: build/view.js:1
+#: src/admin/utils/data.js:311
 #: src/utils/functions.js:700
 #: src/utils/options.js:10
 msgid "Theme-2"
 msgstr ""
 
-#: src/admin/utils/data.js:255
+#: build/admin-dashboard.js:2
+#: build/view.js:1
+#: src/admin/utils/data.js:317
 #: src/utils/functions.js:708
 #: src/utils/options.js:11
 msgid "Theme-3"
 msgstr ""
 
-#: src/admin/utils/data.js:261
+#: build/admin-dashboard.js:2
+#: build/view.js:1
+#: src/admin/utils/data.js:323
 #: src/utils/functions.js:716
 #: src/utils/options.js:12
 msgid "Theme-4"
 msgstr ""
 
-#: src/admin/utils/data.js:267
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:329
 msgid "Theme-5"
 msgstr ""
 
-#: src/admin/utils/data.js:273
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:335
 msgid "Theme-6"
 msgstr ""
 
-#: src/admin/utils/data.js:279
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:341
 msgid "Theme-7"
 msgstr ""
 
-#: src/admin/utils/data.js:285
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:347
 msgid "Theme-8"
 msgstr ""
 
-#: src/admin/utils/data.js:291
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:353
 msgid "Theme-9"
 msgstr ""
 
-#: src/admin/utils/data.js:297
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:359
 msgid "Theme-10"
 msgstr ""
 
-#: src/admin/utils/data.js:303
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:365
 msgid "Theme-11"
 msgstr ""
 
-#: src/admin/utils/data.js:309
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:371
 msgid "Theme-12"
 msgstr ""
 
-#: src/admin/utils/data.js:315
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:377
 msgid "Theme-13"
 msgstr ""
 
-#: src/admin/utils/data.js:321
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:383
 msgid "Theme-14"
 msgstr ""
 
-#: src/admin/utils/data.js:327
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:389
 msgid "Theme-15"
 msgstr ""
 
-#: src/admin/utils/data.js:333
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:395
 msgid "Terminal-Install"
 msgstr ""
 
-#: src/admin/utils/data.js:386
+#: build/admin-dashboard.js:2
+#: src/admin/utils/blocks.js:29
+#: src/admin/utils/data.js:401
+msgid "Secret API Key"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/blocks.js:35
+#: src/admin/utils/data.js:407
+msgid "Neon Coupon"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/blocks.js:41
+#: src/admin/utils/data.js:413
+msgid "Palette Swatches"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/blocks.js:47
+#: src/admin/utils/data.js:420
+msgid "Code Block"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/blocks.js:53
+#: src/admin/utils/data.js:427
+msgid "Progress Ring"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/blocks.js:59
+#: src/admin/utils/data.js:433
+msgid "ChatGPT Prompt"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: src/admin/utils/data.js:448
 msgid "Buy Now ➜"
 msgstr ""
 
-#: src/block.json:6
-msgid "The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying"
+#: build/admin-dashboard.js:2
+#: src/admin/utils/blocks.js:23
+msgid "Terminal Install"
 msgstr ""
 
-#: src/block.json:9
-msgid "click to copy"
+#: build/admin-post.js:1
+#: src/admin/post.js:9
+#: src/Components/Backend/ClipBoard.js:25
+msgid "Copied Successfully!"
 msgstr ""
 
-#: src/block.json:9
-msgid "copy to clipboard"
+#: build/view.js:1
+#: src/Components/Backend/Edit.js:34
+#: src/Components/Common/Forms/Form2.js:18
+#: src/Components/Common/Forms/Form3.js:15
+#: src/Components/Common/Forms/Form4.js:14
+#: src/Components/Common/Style.js:60
+#: src/view.js:37
+msgid "Copied"
 msgstr ""
 
-#: src/block.json:9
-msgid "block"
+#: build/view.js:1
+#: src/Components/Common/Elements/Button.js:18
+msgid "Copy"
+msgstr ""
+
+#: build/view.js:1
+#: src/Components/Common/Forms/Form4.js:14
+msgid "Click to copy"
 msgstr ""
 
 #: src/Components/Backend/ClipBoard.js:101
@@ -533,15 +818,6 @@ msgstr ""
 
 #: src/Components/Backend/Edit.js:32
 msgid "Title Here"
-msgstr ""
-
-#: src/Components/Backend/Edit.js:34
-#: src/Components/Common/Forms/Form2.js:18
-#: src/Components/Common/Forms/Form3.js:15
-#: src/Components/Common/Forms/Form4.js:14
-#: src/Components/Common/Style.js:60
-#: src/view.js:37
-msgid "Copied"
 msgstr ""
 
 #: src/Components/Backend/Edit.js:34
@@ -576,10 +852,6 @@ msgstr ""
 
 #: src/Components/Backend/Settings/Genaral/Genarel.js:83
 msgid "Select a Themes"
-msgstr ""
-
-#: src/Components/Backend/Settings/Genaral/Genarel.js:87
-msgid "Select Form"
 msgstr ""
 
 #: src/Components/Backend/Settings/Style/Style.js:55
@@ -617,14 +889,6 @@ msgstr ""
 msgid "Hover content"
 msgstr ""
 
-#: src/Components/Common/Elements/Button.js:18
-msgid "Copy"
-msgstr ""
-
-#: src/Components/Common/Forms/Form4.js:14
-msgid "Click to copy"
-msgstr ""
-
 #: src/utils/options.js:18
 msgid "Vertical"
 msgstr ""
@@ -641,3 +905,32 @@ msgstr ""
 msgid "Style"
 msgstr ""
 
+#: build/block.json
+#: src/block.json
+msgctxt "block title"
+msgid "Click to Copy"
+msgstr ""
+
+#: build/block.json
+#: src/block.json
+msgctxt "block description"
+msgid "The Click To Copy Block plugin offers a seamless Gutenberg block for one-click content copying"
+msgstr ""
+
+#: build/block.json
+#: src/block.json
+msgctxt "block keyword"
+msgid "click to copy"
+msgstr ""
+
+#: build/block.json
+#: src/block.json
+msgctxt "block keyword"
+msgid "copy to clipboard"
+msgstr ""
+
+#: build/block.json
+#: src/block.json
+msgctxt "block keyword"
+msgid "block"
+msgstr ""
